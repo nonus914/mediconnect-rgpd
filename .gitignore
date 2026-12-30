@@ -1,0 +1,17 @@
+# Secrets & certificats privés
+.env
+*.key
+*.pem
+*.crt
+
+# Images de machines virtuelles
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+
+# Fichiers système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
